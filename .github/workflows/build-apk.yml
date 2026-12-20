@@ -1,0 +1,76 @@
+name: Build Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "App.tsx"
+      - "index.ts"
+      - "app.json"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/build-apk.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: "17"
+          distribution: "temurin"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: TypeScript typecheck
+        run: npm run typecheck
+
+      - name: Generate native Android project
+        run: npx expo prebuild --platform android --clean --non-interactive
+
+      - name: Build Android Release APK
+        run: |
+          chmod +x android/gradlew
+          cd android
+          ./gradlew assembleRelease --no-daemon
+
+      - name: Prepare APK file
+        run: |
+          cp android/app/build/outputs/apk/release/app-release.apk Camera-Timestamp-Weather-Location.apk
+          ls -lh Camera-Timestamp-Weather-Location.apk
+
+      - name: Upload APK as Workflow Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Camera-Timestamp-Weather-Location-APK
+          path: Camera-Timestamp-Weather-Location.apk
+          retention-days: 30
+
+      - name: Publish APK to GitHub Releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh release view v1.0.0 >/dev/null 2>&1; then
+            gh release upload v1.0.0 Camera-Timestamp-Weather-Location.apk --clobber
+          else
+            gh release create v1.0.0 Camera-Timestamp-Weather-Location.apk \
+              --title "v1.0.0 - Camera Timestamp, Weather, Location" \
+              --notes "Rilis APK Android untuk aplikasi Camera Timestamp, Weather, Location (Session 11 - Muhammad Nazwar Abdillah Putra)."
+          fi

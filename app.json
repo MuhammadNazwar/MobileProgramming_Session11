@@ -6,9 +6,11 @@
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.muhammadnazwar.cameratimestampapp"
     },
     "android": {
+      "package": "com.muhammadnazwar.cameratimestampapp",
       "edgeToEdgeEnabled": true
     },
     "plugins": [
