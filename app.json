@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Camera Timestamp Weather Location",
+    "slug": "camera-timestamp-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "edgeToEdgeEnabled": true
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Izinkan aplikasi mengakses kamera untuk mengambil foto."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Izinkan aplikasi mengakses lokasi untuk menampilkan alamat dan cuaca."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Izinkan aplikasi menyimpan foto ke galeri.",
+          "savePhotosPermission": "Izinkan aplikasi menyimpan foto ke galeri."
+        }
+      ]
+    ]
+  }
+}
