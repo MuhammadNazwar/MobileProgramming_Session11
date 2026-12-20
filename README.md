@@ -90,14 +90,15 @@ Anda dapat mengunduh source code proyek atau file installer aplikasi melalui tau
 2. **Via Source Code + Expo Go:** Ekstrak file `.zip`, jalankan `npm install` dan `npx expo start`, lalu scan QR Code menggunakan aplikasi **Expo Go**.
 
 ## 8. Dokumentasi dan Demo
-### A. Tampilan Kamera & Overlay Metadata
-<!-- Unggah / drag-and-drop screenshot tampilan kamera di sini -->
+### A. Tampilan
+<img width="350" height="1600" alt="image" src="https://github.com/user-attachments/assets/5be7bea1-6413-4e8b-91b5-1e87b3517281" />
+<img width="350" height="1600" alt="image" src="https://github.com/user-attachments/assets/46211a8c-691c-4faf-bc3a-967bdfa07b38" />
+<img width="350" height="1600" alt="image" src="https://github.com/user-attachments/assets/b2098014-2170-44dd-aed4-37bc6f88d8d1" />
 
-### B. Preview Foto Ber-Watermark
-<!-- Unggah / drag-and-drop screenshot halaman preview sebelum disimpan di sini -->
-
-### C. Hasil Foto Tersimpan di Galeri
-<!-- Unggah / drag-and-drop screenshot hasil foto dari galeri di sini -->
+### B. Hasil
+<img width="350" height="1599" alt="image" src="https://github.com/user-attachments/assets/df97460a-2360-45a2-bb4a-9264df7f0c98" />
+<img width="350" height="1599" alt="image" src="https://github.com/user-attachments/assets/d804c3ad-a0c3-44c7-a174-b17cfd42b032" />
+<img width="350" height="1599" alt="image" src="https://github.com/user-attachments/assets/20bfb8fa-50b6-4fb3-a009-0c609dff0a84" />
 
 ---
 
