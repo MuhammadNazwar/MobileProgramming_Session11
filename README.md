@@ -41,7 +41,6 @@ Dalam aplikasi ini, pengguna dapat mengambil foto menggunakan kamera belakang ma
 - Expo CLI melalui `npx`.
 - VS Code / VSCodium atau code editor lainnya.
 - Aplikasi **Expo Go** pada perangkat Android/iOS (atau emulator Android).
-
 **Langkah-langkah instalasi:**
 1. Clone repository dari GitHub.
    ```bash
