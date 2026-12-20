@@ -96,9 +96,9 @@ Anda dapat mengunduh source code proyek atau file installer aplikasi melalui tau
 <img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/b2098014-2170-44dd-aed4-37bc6f88d8d1" />
 
 ### B. Hasil
-<img width="796" height="1600" alt="image" src="https://github.com/user-attachments/assets/df97460a-2360-45a2-bb4a-9264df7f0c98" />
-<img width="796" height="1600" alt="image" src="https://github.com/user-attachments/assets/d804c3ad-a0c3-44c7-a174-b17cfd42b032" />
-<img width="796" height="1600" alt="image" src="https://github.com/user-attachments/assets/20bfb8fa-50b6-4fb3-a009-0c609dff0a84" />
+<img width="398" height="800" alt="image" src="https://github.com/user-attachments/assets/df97460a-2360-45a2-bb4a-9264df7f0c98" />
+<img width="398" height="800" alt="image" src="https://github.com/user-attachments/assets/d804c3ad-a0c3-44c7-a174-b17cfd42b032" />
+<img width="398" height="800" alt="image" src="https://github.com/user-attachments/assets/20bfb8fa-50b6-4fb3-a009-0c609dff0a84" />
 
 ---
 
